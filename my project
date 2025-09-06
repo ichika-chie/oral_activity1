@@ -1,0 +1,183 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <title>Personal Portfolio</title>
+    <style>
+    html{
+    scroll-behavior: smooth;
+}
+
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Poppins', sans-serif;
+    background: #e99898;
+}
+
+main{
+    font-style: italic;
+    font-size: medium
+}
+
+.intro{
+    margin-left: auto;
+    margin-right: auto;
+    text-align: center;
+    background-color: #f0c7c7;
+}
+
+img{
+    width: 100px;
+    height: 100px;
+    border-radius: 50%;
+    margin-top: 20px;
+    margin-bottom: 20px;
+}
+
+.infos{
+    margin-left: auto;
+    background-color: #f0c7c7;
+}
+
+.Loves{
+    margin-left: auto;
+    margin-right: 0in;
+    background-color: #f0c7c7;
+}
+
+table{
+    margin-left: auto;
+    margin-right: auto;
+    font-style: italic;
+    font-size: medium;
+    background-color: #ddd2d2;
+}  
+
+.music{
+    margin-left: auto;
+    margin-right: auto;
+    text-align: center;
+    background-color: #f0c7c7;
+}
+    </style>
+</head>
+<body>
+    <main>
+    <fieldset class="intro">
+            <h2>Nina Chie Oral</h2>
+            <img src="me.jpg" alt="Nina Chie Oral" width="200" height="200">
+                <p>I'm a 1st year student from BSIT 1-D. I honestly don't know anything 
+                    related to coding when I first enter this field.
+                    But as time goes by, I am starting to learn through the help  of my teachers
+                    and by  also watching videos in youtube. I am willing to learn more and I want 
+                    to be a successful person in the future.</p>
+    </fieldset>
+    <br>
+    <fieldset class="infos">
+            <legend><strong>My Infos:</strong></legend>
+                <p>Birthday: May 17, 2007</p>
+                <p>Address: Upper Casili, Mandaue</p>
+                <br>
+                <p><strong>Contact me through:</strong></p>
+            <ul>
+                <a href="ninachieoral@gmail.com">Email</a><br>
+                <a href="https://www.facebook.com/ix.chie?mibextid=wwXIfr&rdid=l9JGdLEV7HH83mMf&share_url=https%3A%2F%2Fwww.facebook.com%2Fshare%2F1VK8sp3mYL%2F%3Fmibextid%3DwwXIfr" target="_blank">Facebook</a><br>
+                <a href="https://www.instagram.com/nyxchv._/" target="_blank">Instagram</a>
+            </ul>
+    </fieldset>
+    <br>
+    <fieldset class="Loves">
+            <p><strong>Here are some things that I love:</strong></p>
+            <table border="1">
+                <tr>
+                    <th>Fav Food</th>
+                    <th>Hobbies</th>
+                    <th>Talents</th>
+                </tr>
+                <tr>
+                    <td>Pizza</td>
+                    <td>Listening to Music</td>
+                    <td>Singing</td>
+                </tr>
+                <tr>
+                    <td>Fries</td>
+                    <td>Watching Movies</td>
+                    <td>Playing Guitar</td>
+                </tr>
+                <tr>
+                    <td>Burger</td>
+                    <td>Reading MMM</td>
+                    <td>Drawing</td>
+                </tr>
+            </table>
+    </fieldset>
+    <br>
+    <fieldset class="music">
+        <p><strong>As I have said, I love listening to music so here are some of my favs.</strong></p>
+        <br>
+         <p>All of the Girls You Loved Before|Taylor Swift</p>
+            <audio controls>
+                <source src="All Of The Girls You Loved Before.mp3" type="audio/mpeg">
+                <source src="All Of The Girls You Loved Before.mp3" type="audio/mpeg">
+                Your browser does not support the audio tag.
+            </audio>
+            <br>
+            <p>Capital Letters|Hailee Steinfield</p>
+            <audio controls>
+                <source src="Capital Letters.mp3" type="audio/mpeg">
+                <source src="Capital Letters.mp3" type="audio/mpeg">
+                Your browser does not support the audio tag.
+            </audio>
+            <br>
+            <p>I like me Better|Lauv</p>
+            <audio controls>
+                <source src="I like me better.mp3" type="audio/mpeg">
+                <source src="I like me better.mp3" type="audio/mpeg">
+                Your browser does not support the audio tag.
+            </audio>
+            <br>
+            <p>Love Me Like You Do|Ellie Goulding</p>
+            <audio controls>
+                <source src="Love me like you do.mp3" type="audio/mpeg">
+                <source src="Love me like you do.mp3" type="audio/mpeg">
+                Your browser does not support the audio tag.
+            </audio>
+            <br>
+            <p>Still Into You|Paramore</p>
+            <audio controls>
+                <source src="Still into You.mp3" type="audio/mpeg">
+                <source src="Still into You.mp3" type="audio/mpeg">
+                Your browser does not support the audio tag.
+            </audio>
+            <br>
+            <p>Strong|One Direction</p>
+            <audio controls>
+                <source src="Strong.mp3" type="audio/mpeg">
+                <source src="Strong.mp3" type="audio/mpeg">
+                Your browser does not support the audio tag.
+            </audio>
+            <br>
+            <p>Supernatural|Ariana Grande</p>
+            <audio controls>
+                <source src="Supernatural.mp3" type="audio/mpeg">
+                <source src="Supernatural.mp3" type="audio/mpeg">
+                Your browser does not support the audio tag.
+            </audio>
+            <br>
+            <p>Young and Beautiful|Lana Del Rey</p>
+            <audio controls>
+                <source src="Young and Beautiful.mp3" type="audio/mpeg">
+                <source src="Young and Beautiful.mp3" type="audio/mpeg">
+                Your browser does not support the audio tag.
+            </audio>
+    </fieldset>
+    </main>
+</body>
+</html>
